@@ -11,3 +11,4 @@
 - train.py : EDA, preprocessing, tuning 3 model, evaluasi
 - models/churn_pipeline.joblib : pipeline terbaik + ambang keputusan
 - app.py : aplikasi Streamlit
+https://churndataset.streamlit.app/
